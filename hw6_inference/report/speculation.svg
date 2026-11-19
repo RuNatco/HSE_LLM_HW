@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="760" height="390" preserveAspectRatio="xMinYMin meet" viewBox="0 0 760 390" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="760" height="390"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-390)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="65" y="365" style="font-family: Helvetica; font-size: 15px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,730) scale(1,-1)">Speculation and load</text>
+			<path d="M 65,55 L 695,55 Z" style="stroke: rgb(89%,91%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="12" y="52.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,104) scale(1,-1)">0.0</text>
+			<path d="M 65,110 L 695,110 Z" style="stroke: rgb(89%,91%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="12" y="107.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,214) scale(1,-1)">23.7</text>
+			<path d="M 65,165 L 695,165 Z" style="stroke: rgb(89%,91%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="12" y="162.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,324) scale(1,-1)">47.5</text>
+			<path d="M 65,220 L 695,220 Z" style="stroke: rgb(89%,91%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="12" y="217.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,434) scale(1,-1)">71.2</text>
+			<path d="M 65,275 L 695,275 Z" style="stroke: rgb(89%,91%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="12" y="272.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,544) scale(1,-1)">95.0</text>
+			<path d="M 65,330 L 695,330 Z" style="stroke: rgb(89%,91%,93%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="12" y="327.0" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,654) scale(1,-1)">118.7</text>
+			<text x="104.52830188679245" y="35" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,70) scale(1,-1)">30</text>
+			<text x="154.0566037735849" y="35" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,70) scale(1,-1)">60</text>
+			<text x="253.1132075471698" y="35" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,70) scale(1,-1)">120</text>
+			<text x="451.2264150943396" y="35" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,70) scale(1,-1)">240</text>
+			<text x="649.3396226415094" y="35" style="font-family: Times-Roman; font-size: 10px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,70) scale(1,-1)">360</text>
+			<path d="M 65,55 L 695,55 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 65,55 L 65,330 Z" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="360" y="12" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,24) scale(1,-1)">RPM</text>
+			<text x="8" y="342" style="font-family: Times-Roman; font-size: 11px;fill: rgb(0%,0%,0%); stroke:none;" transform="translate(0,684) scale(1,-1)">P90, s</text>
+			<polyline points="114.5283 69.81804, 164.0566 71.92871, 263.1132 77.53369, 461.2264 109.313, 659.3396 232.1686" style="stroke: rgb(9%,41%,58%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<circle cx="114.52830188679245" cy="69.81803927831565" r="3" style="stroke: rgb(9%,41%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,58%); fill-rule: evenodd;"/>
+			<circle cx="164.0566037735849" cy="71.92870651037703" r="3" style="stroke: rgb(9%,41%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,58%); fill-rule: evenodd;"/>
+			<circle cx="263.1132075471698" cy="77.53368503061606" r="3" style="stroke: rgb(9%,41%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,58%); fill-rule: evenodd;"/>
+			<circle cx="461.2264150943396" cy="109.31304657138114" r="3" style="stroke: rgb(9%,41%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,58%); fill-rule: evenodd;"/>
+			<circle cx="659.3396226415094" cy="232.16861902769105" r="3" style="stroke: rgb(9%,41%,58%); stroke-linecap: butt; stroke-width: 1; fill: rgb(9%,41%,58%); fill-rule: evenodd;"/>
+			<text x="80" y="345" style="font-family: Times-Roman; font-size: 11px;fill: rgb(9%,41%,58%); stroke:none;" transform="translate(0,690) scale(1,-1)">Default vLLM</text>
+			<polyline points="114.5283 71.32817, 164.0566 75.133, 263.1132 85.14145, 461.2264 232.0474, 659.3396 294.1304" style="stroke: rgb(81%,47%,14%); stroke-linecap: butt; stroke-width: 2; fill: None; fill-rule: evenodd;"/>
+			<circle cx="114.52830188679245" cy="71.32816911235534" r="3" style="stroke: rgb(81%,47%,14%); stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,47%,14%); fill-rule: evenodd;"/>
+			<circle cx="164.0566037735849" cy="75.13300473419115" r="3" style="stroke: rgb(81%,47%,14%); stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,47%,14%); fill-rule: evenodd;"/>
+			<circle cx="263.1132075471698" cy="85.1414546231862" r="3" style="stroke: rgb(81%,47%,14%); stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,47%,14%); fill-rule: evenodd;"/>
+			<circle cx="461.2264150943396" cy="232.04744450639012" r="3" style="stroke: rgb(81%,47%,14%); stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,47%,14%); fill-rule: evenodd;"/>
+			<circle cx="659.3396226415094" cy="294.13043478260875" r="3" style="stroke: rgb(81%,47%,14%); stroke-linecap: butt; stroke-width: 1; fill: rgb(81%,47%,14%); fill-rule: evenodd;"/>
+			<text x="345" y="345" style="font-family: Times-Roman; font-size: 11px;fill: rgb(81%,47%,14%); stroke:none;" transform="translate(0,690) scale(1,-1)">N-gram, 5 tokens</text>
+		</g>
+	</g>
+</svg>
