@@ -1,0 +1,15 @@
+{
+  "name": "student_lr1e5",
+  "learning_rate": 1e-05,
+  "epochs": 3,
+  "seed": 42,
+  "training_examples": 125,
+  "train_metrics": {
+    "train_runtime": 113.7877,
+    "train_samples_per_second": 3.296,
+    "train_steps_per_second": 0.422,
+    "total_flos": 8934865980936192.0,
+    "train_loss": 0.17997509078122675,
+    "epoch": 3.0
+  }
+}

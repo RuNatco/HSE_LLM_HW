@@ -1,0 +1,18 @@
+{
+  "student_model": "Qwen/Qwen3-8B",
+  "teacher_model": "Qwen/Qwen3-32B",
+  "training_examples": 125,
+  "epochs": 3,
+  "learning_rate": 2e-05,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "seed": 42,
+  "train_metrics": {
+    "train_runtime": 113.3622,
+    "train_samples_per_second": 3.308,
+    "train_steps_per_second": 0.423,
+    "total_flos": 8934865980936192.0,
+    "train_loss": 0.14769782139531648,
+    "epoch": 3.0
+  }
+}

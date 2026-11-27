@@ -1,0 +1,8 @@
+{
+  "name": "awq_massive",
+  "method": "awq",
+  "calibration": "massive",
+  "seed": 42,
+  "num_calibration_samples": 128,
+  "max_seq_length": 2048
+}

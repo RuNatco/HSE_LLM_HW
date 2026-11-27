@@ -1,0 +1,13 @@
+{
+  "run": "student_epochs5",
+  "quality": 0.5867417279411764,
+  "intent_accuracy": 0.76171875,
+  "slot_micro_f1": 0.4117647058823529,
+  "frame_exact_match": 0.26171875,
+  "valid_json_rate": 0.98046875,
+  "n": 256,
+  "learning_rate": 2e-05,
+  "epochs": 5.0,
+  "name": "student_epochs5",
+  "model_path": "artifacts_compression_hw/student_sft"
+}

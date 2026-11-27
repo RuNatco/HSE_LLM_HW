@@ -1,0 +1,4 @@
+.DS_Store
+.checkpoint_downloads/
+artifacts_compression_hw/awq_massive/*.safetensors
+artifacts_compression_hw/student_sft/*.safetensors

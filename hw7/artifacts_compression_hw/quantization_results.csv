@@ -1,0 +1,8 @@
+run,quality,intent_accuracy,slot_micro_f1,frame_exact_match,valid_json_rate,n,path,name,method,calibration,seed,num_calibration_samples,max_seq_length,group_size,smoothing_strength
+baseline,0.2835187353629976,0.375,0.1920374707259953,0.10546875,0.5234375,256,,,,,,,,,
+awq_massive,0.3334319320712695,0.421875,0.2449888641425389,0.125,0.58203125,256,artifacts_compression_hw/awq_massive,awq_massive,awq,massive,42.0,128.0,2048.0,,
+awq_wikitext,0.3104204136690647,0.390625,0.2302158273381295,0.12109375,0.5,256,artifacts_compression_hw/awq_wikitext,awq_wikitext,awq,wikitext,42.0,128.0,2048.0,,
+gptq_group128,0.2722518382352941,0.3515625,0.1929411764705882,0.09765625,0.4765625,256,artifacts_compression_hw/gptq_group128,gptq_group128,gptq,massive,42.0,128.0,2048.0,128.0,
+gptq_group64,0.267736731438515,0.3359375,0.1995359628770301,0.1015625,0.46875,256,artifacts_compression_hw/gptq_group64,gptq_group64,gptq,massive,42.0,128.0,2048.0,64.0,
+smoothquant_05,0.3732032854209445,0.5,0.2464065708418891,0.15625,0.69921875,256,artifacts_compression_hw/smoothquant_05,smoothquant_05,smoothquant,massive,42.0,128.0,2048.0,,0.5
+smoothquant_08,0.2507169699367089,0.32421875,0.17721518987341772,0.09765625,0.4375,256,artifacts_compression_hw/smoothquant_08,smoothquant_08,smoothquant,massive,42.0,128.0,2048.0,,0.8
